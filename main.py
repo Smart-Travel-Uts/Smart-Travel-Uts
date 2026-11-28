@@ -14,6 +14,7 @@ from api.transporte_router import router as transporte_router
 from api.itinerario_router import router as itinerario_router
 from api.clima_router import router as clima_router
 from api.colaboracion_router import router as colaboracion_router
+from api.resena_router import router as resena_router
 
 
 app = FastAPI(title="Web Services API", version="1.0.0")
@@ -32,6 +33,7 @@ app.include_router(transporte_router)
 app.include_router(colaboracion_router)
 app.include_router(itinerario_router)
 app.include_router(clima_router)
+app.include_router(resena_router)
 
 
 @app.get("/")
