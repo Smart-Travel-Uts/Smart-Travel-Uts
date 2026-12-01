@@ -19,6 +19,7 @@ from api.alertas_notificaciones_router import router as alertas_notificaciones_r
 from api.exportacion_itinerario_router import router as exportacion_itinerario_router
 from api.traduccion_divisas_router import router as traduccion_divisas_router
 from api.integracion_reservas_router import router as integracion_reservas_router
+from api.gamificacion_router import router as gamificacion_router
 
 
 app = FastAPI(title="Web Services API", version="1.0.0")
@@ -42,6 +43,7 @@ app.include_router(alertas_notificaciones_router)
 app.include_router(exportacion_itinerario_router)
 app.include_router(traduccion_divisas_router)
 app.include_router(integracion_reservas_router)
+app.include_router(gamificacion_router)
 
 
 @app.get("/")
