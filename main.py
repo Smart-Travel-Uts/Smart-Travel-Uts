@@ -25,6 +25,7 @@ from api.pagos_router import router as pagos_router
 from api.recomendaciones_router import router as recomendaciones_router
 from api.servicios_cercanos_api import router as servicios_cercanos_router
 from api.presupuesto_router import router as presupuesto_router
+from api.soporte_router import router as soporte_router
 
 
 app = FastAPI(title="Web Services API", version="1.0.0")
@@ -54,6 +55,7 @@ app.include_router(pagos_router)
 app.include_router(recomendaciones_router)
 app.include_router(servicios_cercanos_router)
 app.include_router(presupuesto_router)
+app.include_router(soporte_router)
 
 
 @app.get("/")
